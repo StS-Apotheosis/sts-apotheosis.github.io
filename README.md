@@ -10,5 +10,4 @@
   - Note it is currently in **draft form**; I am in the process of expanding and polishing the write up.
 
 # Contact
-- [LinkedIn](https://www.linkedin.com/in/kevin-li-3aa78848/)
 - Email: kli6891@gmail.com
