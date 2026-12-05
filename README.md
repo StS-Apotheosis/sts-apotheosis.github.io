@@ -2,7 +2,7 @@
 
 # Headline Results
 - With search: **97.1%** win rate on Ironclad, A20H.
-- Without search: **93.5%**
+- Without search: **93.5%**.
 
 # Quickstart
 - To download the network weights and the mod, please visit [this companion repo](https://github.com/StS-Apotheosis/Apotheosis).
