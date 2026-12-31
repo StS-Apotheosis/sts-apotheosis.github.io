@@ -1,4 +1,4 @@
-# Apotheosis - A Superhuman Slay the Spire AI (Ironclad, A20H).
+# Apotheosis - A Superhuman Slay the Spire AI
 
 # Headline Results
 
