@@ -1,8 +1,15 @@
 # Apotheosis - A Superhuman Slay the Spire AI (Ironclad, A20H).
 
 # Headline Results
-- With search: **97.1%** win rate on Ironclad, A20H.
-- Without search: **93.5%**.
+
+Winrate on A20H 
+
+|   |  Ironclad | Silent  |  Defect | Watcher  |
+|---|---|---|---|---|
+| With search  |  **98.6%** |  **96.5%** |  -  | -  |
+| Without search | 94.7%  | 91.0%  |  - |  - |
+
+Defect is under preparation; Watcher is TBA.
 
 # Quickstart
 - To download the network weights and the mod, please visit [this companion repo](https://github.com/StS-Apotheosis/Apotheosis).
